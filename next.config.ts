@@ -1,10 +1,6 @@
-const nextConfig = {
+const nextConfig: NextConfig = {
   output: "export",
-  images: {
-    unoptimized: true,
-  },
-  trailingSlash: true,
-  skipTrailingSlashRedirect: true,
+  images: { unoptimized: true },
 };
 
 export default nextConfig;
